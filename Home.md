@@ -31,7 +31,9 @@ NodeMCU GND –> Rotary Encoder Gnd (GND)
 
 
 NodeMCU RX (GPIO3) –> Led Strip Data
+
 NodeMCU GND –> Led Strip Ground
+
 NodeMCU 5V –> Led Strip +5V (Max 10/20 led)
 
 # Create EspHome binaries
