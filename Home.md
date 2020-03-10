@@ -37,7 +37,7 @@ NodeMCU GND –> Led Strip Ground
 NodeMCU 5V –> Led Strip +5V (Max 10/20 led)
 
 # Create EspHome binaries
-Use the script linked below to create EspHome binaries to flash on the NodeMcu.
+Use the script linked below to get the EspHome script needed to create the binaries for the NodeMcu.
 https://github.com/MrDomotz/DomotzLight/blob/master/espHome_DomotzLight.yaml
 
 
