@@ -13,9 +13,9 @@ The NodeMCU is flashed with the EspHome script [espHome_DomotzLight.yaml](https:
 [![Domotz Light](http://i3.ytimg.com/vi/VUFVaLq-ehk/maxresdefault.jpg)](https://www.youtube.com/watch?v=VUFVaLq-ehk "Domotz Light")
 
 # For this project you need
-– Led Strip WS2811/2812/SK6812
-– Rotary Encoder
-– NodeMcu / Wemos D1 Mini
+* Led Strip WS2811/2812/SK6812
+* Rotary Encoder
+* NodeMcu / Wemos D1 Mini
 
 # Connections based on the EspHome script (you can modify the pin assignment)
 
