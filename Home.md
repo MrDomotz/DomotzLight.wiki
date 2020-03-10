@@ -20,9 +20,13 @@ The NodeMCU is flashed with the EspHome script [espHome_DomotzLight.yaml](https:
 # Connections based on the EspHome script (you can modify the pin assignment)
 
 NodeMCU D1 –> Rotary Encoder A (CLK)
+
 NodeMCU D2 –> Rotary Encoder B (DT)
+
 NodeMCU D5 –> Rotary Encoder Push Button (SW)
+
 NodeMCU 5V –> Rotary Encoder Vcc (+)
+
 NodeMCU GND –> Rotary Encoder Gnd (GND)
 
 
